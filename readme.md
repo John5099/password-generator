@@ -1,1 +1,2 @@
-password generated using python 
+password generator using python 
+code by - John bc
